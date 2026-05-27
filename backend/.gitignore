@@ -1,0 +1,19 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Spring Boot
+spring-boot-run.pid
+
+# H2 database
+data/
+
+# Logs
+*.log
