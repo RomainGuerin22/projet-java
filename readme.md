@@ -157,4 +157,4 @@ Le frontend démarre sur **http://localhost:5173**
 |------|-----|------------------------|
 | Public | http://localhost:5173 | - |
 | Admin | http://localhost:5173/admin | À créer via /register puis passer en ADMIN via H2 console |
-| H2 Console | http://localhost:8080/h2-console | JDBC: `jdbc:h2:mem:testdb` / User: `sa` |
+| H2 Console | http://localhost:8080/h2-console | JDBC: `jdbc:h2:file:./data/db` / User: `sa` |
